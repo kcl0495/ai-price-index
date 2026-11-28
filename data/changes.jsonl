@@ -285,3 +285,5 @@
 {"date": "2026-11-26", "type": "model_added", "model": "tngtech/deepseek-r1t2-chimera", "name": "TNG: DeepSeek R1T2 Chimera", "in": 1.0, "out": 2.625}
 {"date": "2026-11-26", "type": "model_removed", "model": "unbiased/pareto-26.10", "name": "Pareto 26.10"}
 {"date": "2026-11-26", "type": "model_removed", "model": "unbiased/pareto-26.9", "name": "Pareto 26.9"}
+{"date": "2026-11-27", "type": "model_added", "model": "inclusionai/ling-3.2-flash", "name": "inclusionAI: Ling 3.2 Flash", "in": 0.3, "out": 0.9}
+{"date": "2026-11-27", "type": "pricing_page_changed", "vendor": "xai", "url": "https://docs.x.ai/docs/models"}
