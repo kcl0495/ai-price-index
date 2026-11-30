@@ -288,3 +288,4 @@
 {"date": "2026-11-27", "type": "model_added", "model": "inclusionai/ling-3.2-flash", "name": "inclusionAI: Ling 3.2 Flash", "in": 0.3, "out": 0.9}
 {"date": "2026-11-27", "type": "pricing_page_changed", "vendor": "xai", "url": "https://docs.x.ai/docs/models"}
 {"date": "2026-11-28", "type": "pricing_page_changed", "vendor": "mistral", "url": "https://mistral.ai/pricing"}
+{"date": "2026-11-29", "type": "model_removed", "model": "moonshotai/kimi-k2", "name": "MoonshotAI: Kimi K2 0711"}
