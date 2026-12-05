@@ -316,3 +316,5 @@
 {"date": "2026-12-03", "type": "model_added", "model": "z-ai/glm-5.4", "name": "Z.ai: GLM 5.4", "in": 1.4, "out": 4.4}
 {"date": "2026-12-03", "type": "model_removed", "model": "inclusionai/ling-3.2-flash", "name": "inclusionAI: Ling 3.2 Flash"}
 {"date": "2026-12-03", "type": "model_removed", "model": "upstage/solar-mini4", "name": "Upstage: Solar Mini 4"}
+{"date": "2026-12-04", "type": "model_added", "model": "minimax/minimax-m4", "name": "MiniMax: MiniMax M4", "in": 0.8, "out": 3.1}
+{"date": "2026-12-04", "type": "model_added", "model": "qwen/qwen4-35b-a3b", "name": "Qwen: Qwen4 35B A3B", "in": 0.06, "out": 0.36}
