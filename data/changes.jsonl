@@ -318,3 +318,12 @@
 {"date": "2026-12-03", "type": "model_removed", "model": "upstage/solar-mini4", "name": "Upstage: Solar Mini 4"}
 {"date": "2026-12-04", "type": "model_added", "model": "minimax/minimax-m4", "name": "MiniMax: MiniMax M4", "in": 0.8, "out": 3.1}
 {"date": "2026-12-04", "type": "model_added", "model": "qwen/qwen4-35b-a3b", "name": "Qwen: Qwen4 35B A3B", "in": 0.06, "out": 0.36}
+{"date": "2026-12-05", "type": "model_added", "model": "anthropic/claude-mythos-5", "name": "Anthropic: Claude Mythos 5", "in": 10.0, "out": 50.0}
+{"date": "2026-12-05", "type": "model_added", "model": "anthropic/claude-mythos-5.1", "name": "Anthropic: Claude Mythos 5.1", "in": 10.0, "out": 50.0}
+{"date": "2026-12-05", "type": "model_added", "model": "anthropic/claude-mythos-5.2", "name": "Anthropic: Claude Mythos 5.2", "in": 8.0, "out": 40.0}
+{"date": "2026-12-05", "type": "model_added", "model": "openai/gpt-5.6-cyber", "name": "OpenAI: GPT-5.6 Cyber", "in": 12.5, "out": 75.0}
+{"date": "2026-12-05", "type": "model_added", "model": "stealth/tinsel-alpha", "name": "Tinsel Alpha", "in": 0.0, "out": 0.0}
+{"date": "2026-12-05", "type": "model_removed", "model": "anthracite-org/magnum-v4-72b", "name": "Magnum v4 72B"}
+{"date": "2026-12-05", "type": "model_removed", "model": "mancer/weaver", "name": "Mancer: Weaver (alpha)"}
+{"date": "2026-12-05", "type": "model_removed", "model": "undi95/remm-slerp-l2-13b", "name": "ReMM SLERP 13B"}
+{"date": "2026-12-05", "type": "pricing_page_changed", "vendor": "mistral", "url": "https://mistral.ai/pricing"}
