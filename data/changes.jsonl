@@ -327,3 +327,8 @@
 {"date": "2026-12-05", "type": "model_removed", "model": "mancer/weaver", "name": "Mancer: Weaver (alpha)"}
 {"date": "2026-12-05", "type": "model_removed", "model": "undi95/remm-slerp-l2-13b", "name": "ReMM SLERP 13B"}
 {"date": "2026-12-05", "type": "pricing_page_changed", "vendor": "mistral", "url": "https://mistral.ai/pricing"}
+{"date": "2026-12-06", "type": "model_removed", "model": "mistralai/mistral-large", "name": "Mistral Large"}
+{"date": "2026-12-06", "type": "model_removed", "model": "mistralai/mistral-saba", "name": "Mistral: Saba"}
+{"date": "2026-12-06", "type": "model_removed", "model": "mistralai/mixtral-8x22b-instruct", "name": "Mistral: Mixtral 8x22B Instruct"}
+{"date": "2026-12-06", "type": "model_removed", "model": "openai/gpt-3.5-turbo-16k", "name": "OpenAI: GPT-3.5 Turbo 16k"}
+{"date": "2026-12-06", "type": "model_removed", "model": "openai/gpt-4", "name": "OpenAI: GPT-4"}
