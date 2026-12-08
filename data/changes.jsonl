@@ -332,3 +332,4 @@
 {"date": "2026-12-06", "type": "model_removed", "model": "mistralai/mixtral-8x22b-instruct", "name": "Mistral: Mixtral 8x22B Instruct"}
 {"date": "2026-12-06", "type": "model_removed", "model": "openai/gpt-3.5-turbo-16k", "name": "OpenAI: GPT-3.5 Turbo 16k"}
 {"date": "2026-12-06", "type": "model_removed", "model": "openai/gpt-4", "name": "OpenAI: GPT-4"}
+{"date": "2026-12-07", "type": "model_added", "model": "inclusionai/ling-3.2-flash", "name": "inclusionAI: Ling 3.2 Flash", "in": 0.3, "out": 0.9}
