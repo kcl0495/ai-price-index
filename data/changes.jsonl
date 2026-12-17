@@ -364,3 +364,7 @@
 {"date": "2026-12-15", "type": "deprecation_announced", "model": "openai/gpt-audio", "name": "OpenAI: GPT Audio", "expires": "2027-01-20"}
 {"date": "2026-12-15", "type": "deprecation_announced", "model": "openai/gpt-audio-mini", "name": "OpenAI: GPT Audio Mini", "expires": "2027-01-20"}
 {"date": "2026-12-15", "type": "pricing_page_changed", "vendor": "deepseek", "url": "https://api-docs.deepseek.com/quick_start/pricing"}
+{"date": "2026-12-16", "type": "model_added", "model": "google/lyria-4", "name": "Google: Lyria 4", "in": 0.0, "out": 0.0}
+{"date": "2026-12-16", "type": "model_added", "model": "juice/juice-1", "name": "MagicPath: Juice 1", "in": 4.0, "out": 22.0}
+{"date": "2026-12-16", "type": "model_added", "model": "meta/muse-ember-1.1", "name": "Meta: Muse Ember 1.1", "in": 0.07, "out": 0.35}
+{"date": "2026-12-16", "type": "model_removed", "model": "inclusionai/ling-3.0-flash-vl", "name": "inclusionAI: Ling 3.0 Flash VL"}
