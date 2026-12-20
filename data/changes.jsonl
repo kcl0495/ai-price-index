@@ -374,3 +374,10 @@
 {"date": "2026-12-18", "type": "model_removed", "model": "meta/muse-spark-1.2-contributor", "name": "Meta: Muse Spark 1.2 Contributor"}
 {"date": "2026-12-18", "type": "model_removed", "model": "meta/muse-spark-1.3-contributor", "name": "Meta: Muse Spark 1.3 Contributor"}
 {"date": "2026-12-18", "type": "pricing_page_changed", "vendor": "mistral", "url": "https://mistral.ai/pricing"}
+{"date": "2026-12-19", "type": "model_added", "model": "google/gemini-helium", "name": "Google: Gemini Helium", "in": 1.5, "out": 7.5}
+{"date": "2026-12-19", "type": "model_added", "model": "meta/muse-glimmer-1.5", "name": "Meta: Muse Glimmer 1.5", "in": 0.3, "out": 1.2}
+{"date": "2026-12-19", "type": "model_added", "model": "nex-agi/nex-ic", "name": "Nex AGI: Nex-IC", "in": 0.6, "out": 2.4}
+{"date": "2026-12-19", "type": "model_added", "model": "prime-intellect/intellect-4", "name": "Prime Intellect: INTELLECT-4", "in": 0.1, "out": 0.4}
+{"date": "2026-12-19", "type": "model_removed", "model": "z-ai/glm-4.5", "name": "Z.ai: GLM 4.5"}
+{"date": "2026-12-19", "type": "model_removed", "model": "z-ai/glm-4.5v", "name": "Z.ai: GLM 4.5V"}
+{"date": "2026-12-19", "type": "model_removed", "model": "z-ai/glm-5-turbo", "name": "Z.ai: GLM 5 Turbo"}
