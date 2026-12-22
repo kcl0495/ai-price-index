@@ -381,3 +381,4 @@
 {"date": "2026-12-19", "type": "model_removed", "model": "z-ai/glm-4.5", "name": "Z.ai: GLM 4.5"}
 {"date": "2026-12-19", "type": "model_removed", "model": "z-ai/glm-4.5v", "name": "Z.ai: GLM 4.5V"}
 {"date": "2026-12-19", "type": "model_removed", "model": "z-ai/glm-5-turbo", "name": "Z.ai: GLM 5 Turbo"}
+{"date": "2026-12-21", "type": "deprecation_announced", "model": "moonshotai/kimi-k2.5", "name": "MoonshotAI: Kimi K2.5", "expires": "2027-01-26"}
