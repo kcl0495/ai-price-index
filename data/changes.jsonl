@@ -397,3 +397,4 @@
 {"date": "2026-12-24", "type": "model_added", "model": "scaledown/toolcall-fast", "name": "ScaleDown: Toolcall Fast", "in": 0.04, "out": 0.0}
 {"date": "2026-12-24", "type": "model_added", "model": "tencent/hy4.1-flash", "name": "Tencent: Hy4.1 flash", "in": 0.035, "out": 0.1405}
 {"date": "2026-12-24", "type": "model_removed", "model": "thinkingmachines/inkling-small", "name": "Thinking Machines: Inkling Small"}
+{"date": "2026-12-25", "type": "pricing_page_changed", "vendor": "deepseek", "url": "https://api-docs.deepseek.com/quick_start/pricing"}
