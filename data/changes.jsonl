@@ -401,3 +401,4 @@
 {"date": "2026-12-26", "type": "model_added", "model": "moonshotai/kimi-k3.2-flash", "name": "MoonshotAI: Kimi K3.2 Flash", "in": 0.3, "out": 1.2}
 {"date": "2026-12-28", "type": "deprecation_announced", "model": "inclusionai/ling-3.2-flash", "name": "inclusionAI: Ling 3.2 Flash", "expires": "2027-01-04"}
 {"date": "2026-12-28", "type": "pricing_page_changed", "vendor": "mistral", "url": "https://mistral.ai/pricing"}
+{"date": "2026-12-30", "type": "deprecation_announced", "model": "anthropic/claude-sonnet-4.5", "name": "Anthropic: Claude Sonnet 4.5", "expires": "2027-03-30"}
