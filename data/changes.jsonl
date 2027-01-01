@@ -402,3 +402,4 @@
 {"date": "2026-12-28", "type": "deprecation_announced", "model": "inclusionai/ling-3.2-flash", "name": "inclusionAI: Ling 3.2 Flash", "expires": "2027-01-04"}
 {"date": "2026-12-28", "type": "pricing_page_changed", "vendor": "mistral", "url": "https://mistral.ai/pricing"}
 {"date": "2026-12-30", "type": "deprecation_announced", "model": "anthropic/claude-sonnet-4.5", "name": "Anthropic: Claude Sonnet 4.5", "expires": "2027-03-30"}
+{"date": "2026-12-31", "type": "model_removed", "model": "microsoft/phi-4", "name": "Microsoft: Phi 4"}
